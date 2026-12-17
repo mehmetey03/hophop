@@ -1,12 +1,12 @@
 #EXTM3U
 #EXT-X-VERSION:3
 #EXT-X-STREAM-INF:PROGRAM-ID=1,BANDWIDTH=2000000,CODECS="",RESOLUTION=1920x1080
-https://trkvz-live.ercdn.net/atvhd/atvhd_1080p.m3u8?st=9YEUeN0YE7BeP0jhUuyG9g&e=1797578631
+https://trkvz-live.ercdn.net/atvhd/atvhd_1080p.m3u8?st=Csz8hcss65oO-4mKXc4hrg&e=1797594930
 #EXT-X-STREAM-INF:PROGRAM-ID=1,BANDWIDTH=1200000,CODECS="",RESOLUTION=1280x720
-https://trkvz-live.ercdn.net/atvhd/atvhd_720p.m3u8?st=9YEUeN0YE7BeP0jhUuyG9g&e=1797578631
+https://trkvz-live.ercdn.net/atvhd/atvhd_720p.m3u8?st=Csz8hcss65oO-4mKXc4hrg&e=1797594930
 #EXT-X-STREAM-INF:PROGRAM-ID=1,BANDWIDTH=800000,CODECS="",RESOLUTION=854x480
-https://trkvz-live.ercdn.net/atvhd/atvhd_480p.m3u8?st=9YEUeN0YE7BeP0jhUuyG9g&e=1797578631
+https://trkvz-live.ercdn.net/atvhd/atvhd_480p.m3u8?st=Csz8hcss65oO-4mKXc4hrg&e=1797594930
 #EXT-X-STREAM-INF:PROGRAM-ID=1,BANDWIDTH=400000,CODECS="",RESOLUTION=640x360
-https://trkvz-live.ercdn.net/atvhd/atvhd_360p.m3u8?st=9YEUeN0YE7BeP0jhUuyG9g&e=1797578631
+https://trkvz-live.ercdn.net/atvhd/atvhd_360p.m3u8?st=Csz8hcss65oO-4mKXc4hrg&e=1797594930
 #EXT-X-STREAM-INF:PROGRAM-ID=1,BANDWIDTH=200000,CODECS="",RESOLUTION=426x240
-https://trkvz-live.ercdn.net/atvhd/atvhd_240p.m3u8?st=9YEUeN0YE7BeP0jhUuyG9g&e=1797578631
+https://trkvz-live.ercdn.net/atvhd/atvhd_240p.m3u8?st=Csz8hcss65oO-4mKXc4hrg&e=1797594930
